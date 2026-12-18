@@ -1,7 +1,7 @@
 # LUMA
 
 A lightweight music player for Windows, for music stored on your own computer.
-Written in Rust (egui/eframe, rodio, lofty, SQLite).
+Written in Rust (egui/eframe, rodio, lofty, SQLite). Currently available on Windows only, later updates will bring Linux support too
 
 ## Launch
 
